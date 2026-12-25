@@ -33,6 +33,14 @@
     .footer a { color: #06c755; }
     .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
     @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+    .demo { text-align: center; margin-bottom: 2rem; }
+    .demo h2 { font-size: 1.2rem; color: #3a5a4a; margin-bottom: 0.4rem; }
+    .demo p { font-size: 0.9rem; color: #6b7b6e; margin-bottom: 1rem; }
+    .demo video { width: 100%; max-width: 320px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .demo .note { font-size: 0.8rem; color: #999; margin-top: 0.8rem; }
+    .demo a.secondary { display: inline-block; background: #e8f5e9; color: #3a5a4a; padding: 0.5rem 1.2rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500; margin-top: 1rem; }
+    .demo a.secondary:hover { background: #d5ede0; }
+    .demo a.hq { display: inline-block; margin-top: 0.6rem; font-size: 0.85rem; color: #3a5a4a; text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -40,6 +48,18 @@
     <div class="hero">
       <h1>小芽水獺 & 波波青蛙</h1>
       <p class="subtitle">河岸慢生活原創角色｜LINE 貼圖集</p>
+    </div>
+
+    <div class="demo">
+      <h2>原創角色動畫：波波的河岸跳躍</h2>
+      <p>我們自製的 2D 水彩動畫——波波青蛙一顆石一塊地跳過河岸，小芽水獺不慌不忙跟上。16 秒、無旁白。</p>
+      <video controls playsinline preload="metadata" poster="assets/products/bobo-jumps-in.png" width="720" height="1280">
+        <source src="assets/demo/bobo-river-jump-demo.mp4" type="video/mp4">
+        你的瀏覽器不支援播放影片。
+      </video>
+      <p class="note">動畫為角色演示；LINE 貼圖是 16 款靜態繁體回覆，見下方商品卡。</p>
+      <a class="secondary" href="#card-bobo-jumps-in">看「波波青蛙 跳著來」貼圖 →</a>
+      <a class="hq" href="assets/demo/bobo-double-trip-reel-hd.mp4" target="_blank" rel="noopener">高畫質直向影片（6.2MB，可存圖分享）</a>
     </div>
 
     <div class="grid">
@@ -70,7 +90,7 @@
         <a href="https://twappleon.github.io/line-sticker-catalog/riverside-morning-hello/" class="secondary">看早安情境介紹 →</a>
         <a href="https://store.line.me/stickershop/product/37911296/zh-Hant?utm_source=github_pages&utm_medium=catalog_cta&utm_content=37911296" target="_blank" rel="noopener">LINE STORE →</a>
       </div>
-      <div class="card">
+      <div class="card" id="card-bobo-jumps-in">
         <h2>波波青蛙 跳著來</h2>
         <p>河岸新朋友波波的16個繁體中文日常回覆。先跳再想，也會記得跳回朋友身邊。</p>
         <span class="tag">活潑</span><span class="tag">日常</span>
